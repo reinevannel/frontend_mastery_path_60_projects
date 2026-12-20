@@ -47,7 +47,7 @@ Inspiré de sites comme [100JSProjects](https://www.100jsprojects.com/).
 ## 🗂️ Structure du dépôt
 
 ```
-Frontend_Mastery_Path_60_projects/
+frontend_mastery_path_60_projects/
 ├── 01-beginner/
 ├── 02-intermediate/
 ├── 03-advanced/
