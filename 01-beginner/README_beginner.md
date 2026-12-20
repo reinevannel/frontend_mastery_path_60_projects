@@ -37,9 +37,36 @@ Ce dépôt fait partie de **Frontend Mastery Path**, un parcours personnel de d�
 - **DOM :** sélection et modification d’éléments, gestion des interactions.
 - **Bonnes pratiques :** accessibilité, lisibilité et expérience utilisateur.
 
+## Méthode d'apprentissage
+
+Le parcours repose sur une approche progressive qui associe pratique régulière, expérimentation et amélioration continue.
+
+Chaque projet constitue une occasion de consolider les connaissances acquises tout en introduisant de nouvelles notions techniques.
+
+### 1. Comprendre
+
+Identifier les objectifs du projet, les fonctionnalités attendues et les compétences nécessaires à sa réalisation.
+
+### 2. Concevoir
+
+Organiser la structure de l'interface, réfléchir aux interactions et anticiper son adaptation aux différentes tailles d'écran.
+
+### 3. Développer
+
+Construire progressivement l'application en utilisant HTML, CSS et JavaScript, avec une attention particulière portée à la qualité et à la lisibilité du code.
+
+### 4. Tester et améliorer
+
+Vérifier les fonctionnalités, corriger les erreurs et améliorer l'accessibilité, le comportement responsive et l'expérience utilisateur.
+
+### 5. Documenter
+
+Conserver une trace du travail réalisé, des difficultés rencontrées et des solutions apportées afin de suivre l'évolution des compétences.
+
 ## À propos du parcours
 
 Ces dix projets constituent la **première étape d’un programme de 60 réalisations**. Chaque exercice permet de mettre en pratique une compétence précise, puis de la réutiliser dans des interfaces de plus en plus complètes.
 
-**Conception et développement :** [Reine Vannel](https://github.com/reinevannel)  
-**Portfolio :** [reinevannel.com](https://reinevannel.com)
+**Conception et développement :** [Reine Vannel](https://github.com/reinevannel)
+
+**Portfolio :** [(https://reinevannel.com)
