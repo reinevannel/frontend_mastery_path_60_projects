@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compteur de clics animé</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <main class="card" id="class">
+      <div class="top">
+        <p class="kicker" id="kicker">Project 01 · UI/Interaction</p>
+        <button id="lang" type="button" aria-label="Changer de langue">EN</button>
+      </div>
+
+      <div class="emoji" id="emoji" aria-hidden="true">😐</div>
+        <h1 id="title">Compteur de clics</h1>
+        <div class="counter" id="counter" aria-live="polite">0</div>
+        <p class="message" id="message">Clique pour commencer !</p>
+
+      <div>
+        <button id="decrement" type="button" aria-label="Diminuer le compteur">-</button>
+        <button id="reset" type="button">Reset</button>
+        <button id="increment" type="button" aria-label="Augmenter le compteur">+</button>
+      </div>
+
+      <p class="hint" id="hint">Clavier : <kbd>+</kbd> <kbd>-</kbd> <kbd>R</kbd></p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
