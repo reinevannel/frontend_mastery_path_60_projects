@@ -3,7 +3,7 @@
 > Parcours structuré de **60 projets** pour passer de débutant à expert en développement front-end.  
 > Du HTML/CSS/JavaScript pur jusqu’à l’architecture avancée avec React, Vue, Svelte et TypeScript.
 
-![Progress](https://img.shields.io/badge/Progression-0%2F60-blue)
+![Progress](https://img.shields.io/badge/Progression-1%2F60-blue)
 ![Level](https://img.shields.io/badge/Niveau_actuel-Débutant-green)
 ![License](https://img.shields.io/badge/Licence-MIT-yellow)
 
