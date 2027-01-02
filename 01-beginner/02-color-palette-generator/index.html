@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+
+    <!--
+    ============================================================
+    02 · COLOR PALETTE GENERATOR | COLORLAB
+    Frontend Mastery Path | Level 01 · Beginner
+    ============================================================
+
+      An interactive color palette generator featuring five
+      dynamically generated colors, HEX code copying, and
+      accessible color labels.
+
+    Technologies: HTML5, CSS3, JavaScript
+    -->
+
+    <!--
+    ------------------------------------------------------------
+    01. DOCUMENT CONFIGURATION
+    ------------------------------------------------------------
+
+      Define character encoding, responsive viewport settings,
+      and the browser tab title.
+    -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColorLab</title>
+
+    <!--
+    ------------------------------------------------------------
+    02. EXTERNAL RESOURCES
+    ------------------------------------------------------------
+
+      Load the custom SVG favicon, establish connections to
+      Google Fonts, and import the application stylesheet.
+    -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <!-- Optimize connections to the Google Fonts servers. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Import Fraunces and Outfit typography. -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Load the application stylesheet. -->
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <!--
+    ------------------------------------------------------------
+    03. APPLICATION CONTAINER
+    ------------------------------------------------------------
+
+    Group the main interface elements within a single
+    application wrapper.
+    -->
+
+    <div class="app">
+
+      <!--
+      ----------------------------------------------------------
+      04. APPLICATION HEADER
+      ----------------------------------------------------------
+
+      Introduce the application and briefly explain its
+      primary functionality.
+      -->
+      <header class="top">
+        <h1>ColorLab</h1>
+        <p class="lede">Generate five colors, copy any HEX, and keep the label readable.</p>
+      </header>
+
+      <!--
+      ----------------------------------------------------------
+      05. DYNAMIC COLOR PALETTE
+      ----------------------------------------------------------
+
+      Provide an empty list container populated dynamically
+      by JavaScript.
+
+      Each generated color is represented by an interactive
+      palette item.
+      -->
+
+      <ul class="palette" id="palette" aria-label="Color palette"></ul>
+
+      <!--
+      ----------------------------------------------------------
+      06. PALETTE GENERATION CONTROLS
+      ----------------------------------------------------------
+
+      Provide a button for generating new color combinations
+      and display the available keyboard shortcut.
+      -->
+      <div class="bar">
+
+        <!-- Generate a new five-color palette. -->
+        <button type="button" class="generate" id="generate">Generate Palette</button>
+        
+        <!-- Display the keyboard shortcut for palette generation. -->
+        <p class="hint">Press <kbd>G</kbd> for a new palette</p>
+      </div>
+    </div>
+
+    <!--
+    ------------------------------------------------------------
+    07. ACCESSIBLE STATUS ANNOUNCEMENTS
+    ------------------------------------------------------------
+
+    Provide a live region for dynamically generated feedback,
+    such as confirmation messages after copying a HEX value.
+
+    role="status" and aria-live="polite" allow assistive
+    technologies to announce updates without interrupting
+    the user's current interaction.
+    -->
+    <p class="live" role="status" aria-live="polite" id="live"></p>
+    
+    <!--
+    ------------------------------------------------------------
+    08. JAVASCRIPT INTEGRATION
+    ------------------------------------------------------------
+
+    Load the application logic after the HTML content to
+    ensure that the required DOM elements are available.
+    -->
+    <script src="script.js"></script>
+  </body>
+</html>
